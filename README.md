@@ -1,5 +1,3 @@
-Vocabulary Quest
-
 Name: Aung Myo Myat
 Course: CIS 117
 Project: Final Project
