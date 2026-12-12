@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+.pyc
+
+# API key and environment variables
+.env
+
+# Local database
+vocabulary.db
+
+# Virtual environment
+.venv/
+venv/
+
+# macOS system files
+.DS_Store
